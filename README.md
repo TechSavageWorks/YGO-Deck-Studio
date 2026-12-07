@@ -62,30 +62,64 @@ YGO Deck Studio is a Windows desktop deck builder with an integrated test duel, 
 
 Captured from the application's browser UI with a fictional sample card list. Official card artwork is not shown; plain placeholder images stand in for card art.
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Deck and search in List view</b><br><img src="docs/images/list-view.png" alt="Deck and search results in List view with fictional sample cards"></td>
-    <td width="50%" align="center"><b>Search options and filters</b><br><img src="docs/images/search-options.png" alt="Search options and filters popover"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Test Duel setup</b><br><img src="docs/images/test-duel.png" alt="Test Duel setup: Practice Dummy intelligence, turn order and deck"></td>
-    <td align="center"><b>Deck statistics</b><br><img src="docs/images/statistics.png" alt="Deck statistics window"></td>
-  </tr>
-</table>
+<details>
+<summary>Deck and search in List view</summary>
+
+<img src="docs/images/list-view.png" alt="Deck and search results in List view with fictional sample cards">
+
+</details>
+
+<details>
+<summary>Search options and filters</summary>
+
+<img src="docs/images/search-options.png" alt="Search options and filters popover">
+
+</details>
+
+<details>
+<summary>Test Duel setup</summary>
+
+<img src="docs/images/test-duel.png" alt="Test Duel setup: Practice Dummy intelligence, turn order and deck">
+
+</details>
+
+<details>
+<summary>Deck statistics</summary>
+
+<img src="docs/images/statistics.png" alt="Deck statistics window">
+
+</details>
 
 <details>
 <summary><b>More screenshots</b></summary>
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Readable deck list</b><br><img src="docs/images/readable-view.png" alt="Readable deck list"></td>
-    <td width="50%" align="center"><b>YDK deck text</b><br><img src="docs/images/ydk-view.png" alt="YDK deck text"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Draw 5 opening hand</b><br><img src="docs/images/opening-hand.png" alt="Draw 5 opening hand"></td>
-    <td align="center"><b>Application menu</b><br><img src="docs/images/app-menu.png" alt="Application menu with deck, view, database and file commands"></td>
-  </tr>
-</table>
+<details>
+<summary>Readable deck list</summary>
+
+<img src="docs/images/readable-view.png" alt="Readable deck list">
+
+</details>
+
+<details>
+<summary>YDK deck text</summary>
+
+<img src="docs/images/ydk-view.png" alt="YDK deck text">
+
+</details>
+
+<details>
+<summary>Draw 5 opening hand</summary>
+
+<img src="docs/images/opening-hand.png" alt="Draw 5 opening hand">
+
+</details>
+
+<details>
+<summary>Application menu</summary>
+
+<img src="docs/images/app-menu.png" alt="Application menu with deck, view, database and file commands">
+
+</details>
 </details>
 
 ## Download
